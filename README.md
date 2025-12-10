@@ -23,7 +23,7 @@ Outros: Estruturação de sites, layouts modernos, desenvolvimento de e-commerce
 
 📂 Projetos em destaque
 
-Sistema completo em PHP
+[Sistema completo em PHP](https://github.com/baladecanhao285/SITE-DEGOESOPTIMIZE)  
 Desenvolvimento de um site com 4 páginas, login, menu via include, CSS global e criação de banco de dados (CRUD será adicionado).
 
 E-commerce de artigos esportivos
