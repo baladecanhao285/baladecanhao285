@@ -1,6 +1,8 @@
 👋 Olá, eu sou Vitor Fontes
 🚀 Sobre mim
 
+<img align='center' src="https://github.com/baladecanhao285/baladecanhao285/blob/main/octocat-1765365537717.png" width="215">
+
 🎓 Estudante do 2º ano do Ensino Médio, focado em tecnologia
 
 💻 Experiência em projetos práticos com PHP, HTML/CSS, JavaScript e MySQL
